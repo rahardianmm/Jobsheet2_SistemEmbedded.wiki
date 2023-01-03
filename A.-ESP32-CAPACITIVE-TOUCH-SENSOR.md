@@ -3,7 +3,10 @@
 _ESP32 CAPACITIVE TOUCH SENSOR 4_
 
 
-Uploading jobsheet-2-A _4(1).mp4…
+
+https://user-images.githubusercontent.com/118638741/210378204-bf893e39-16c5-41d1-98d8-b43fe6f85b8e.mp4
+
+
 
 
 
