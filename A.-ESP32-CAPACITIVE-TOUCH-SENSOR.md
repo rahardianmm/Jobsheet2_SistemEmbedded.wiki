@@ -1,35 +1,16 @@
 # VIDEO
 
 _ESP32 CAPACITIVE TOUCH SENSOR 4_
-
-
-
-https://user-images.githubusercontent.com/118638741/210378204-bf893e39-16c5-41d1-98d8-b43fe6f85b8e.mp4
-
-
-
+![jobsheet-2-A _4(1)](https://user-images.githubusercontent.com/118638741/210386982-b124880f-ed5b-45f9-ab67-20d02744726c.gif)
 
 
 _ESP32 CAPACITIVE TOUCH SENSOR 6_
-
-
-https://user-images.githubusercontent.com/118638741/210377353-ebe14d60-6982-4540-86f1-ddfacae5615a.mp4
-
+![JO2_A_6](https://user-images.githubusercontent.com/118638741/210387015-15d6329b-c219-4312-b49e-3a77b556baef.gif)
 
 
 _ESP32 CAPACITIVE TOUCH SENSOR 7_
-
-
-https://user-images.githubusercontent.com/118638741/210377388-cf3f8813-aa47-47d6-aaa0-0bc662fc98d9.mp4
-
+![jobsheet-2-A-7 (1)](https://user-images.githubusercontent.com/118638741/210387038-0081cb7e-6300-40d7-a406-975d7f3883dd.gif)
 
 
 _ESP32 CAPACITIVE TOUCH SENSOR 8_
-
-
-https://user-images.githubusercontent.com/118638741/210377895-5f116b23-24dd-4994-bf6e-64300c62c530.mp4
-
-
-
-
-
+![jobsheet-2-A-8 (1)](https://user-images.githubusercontent.com/118638741/210387051-7e150c4c-e969-421c-b034-0e63012602f0.gif)
